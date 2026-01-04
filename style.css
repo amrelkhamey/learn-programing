@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+:root {
+  --blue-color: #1359b9;
+  --yellow-color: #ffbc3c;
+  --section-color: #f2f7fb;
+}
+
+.navbar {
+  background-color: var(--blue-color);
+  border-bottom: 1px solid #fff;
+}
+
+.navbar .nav-item a {
+  color: #fff;
+  margin-left: 25px;
+}
+
+.navbar .dropdown-menu a {
+  color: #000;
+  margin-left: 0;
+}
+
+a.nav-link:hover,
+a.nav-link.active,
+.navbar .nav-item .nav-link:focus {
+  color: var(--yellow-color);
+  transition: 0.7s;
+}
+
+.navbar-toggler {
+  font-size: 25px;
+}
+
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+  border: 1px solid #fff;
+}
+
+button.btn.btn2.btn-outline-light {
+  border-radius: 0 10px 10px 0;
+}
+
+.btn-group {
+  margin-left: 25px;
+}
+
+button.btn.btn2.btn-outline-light:hover {
+  background: var(--yellow-color);
+}
+
+/* landing */
+
+.landign {
+  background-color: var(--blue-color);
+  width: 100%;
+  min-height: calc(100vh - 57px);
+}
+
+.land-bage {
+  width: 100%;
+  min-height: calc(100vh - 57px);
+}
+
+.landign .container h1 b {
+  font-size: 2.5rem;
+  color: var(--yellow-color);
+}
+
+.landign .container h1 {
+  margin-bottom: 25px;
+}
+
+.landign .container p {
+  margin-bottom: 25px;
+}
+
+.landign .container .img-landing {
+  margin: auto;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+/* landing */
+
+/* choose */
+
+.choose {
+  background-color: var(--section-color);
+}
+
+/* choose */
+
+/* cards 1 */
+
+.card .btn {
+  background-color: var(--blue-color);
+  color: #fff;
+}
+
+.card a:hover {
+  color: var(--yellow-color);
+}
+
+.feat .icon-card {
+  height: 200px;
+}
+
+.feat .icon-card i {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.feat .icon-card .number {
+  font-size: 12rem;
+  color: #1358b939;
+}
+
+.feat .icon-card .icon {
+  bottom: 10px;
+  color: var(--blue-color);
+}
+
+.card {
+  overflow: hidden;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+  transition: 0.7s;
+}
+
+/* cards 1 */
+
+/* student */
+
+.student {
+  background-color: var(--section-color);
+}
+
+.student .box {
+  padding: 5px;
+  overflow: hidden;
+  position: relative;
+}
+
+.student .box::before {
+  content: "Vist Profile";
+  position: absolute;
+  background-color: #33d1ccb9;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+  transform: translateX(calc(-100% - 10px));
+}
+
+.student .box:hover::before {
+  transform: translateX(0);
+}
+
+/* student */
+
+/* footer */
+
+.top-foot {
+  background-color: var(--blue-color);
+}
+
+.bottom-foot {
+  background-color: var(--blue-color);
+  color: #fff;
+}
+
+footer {
+  background-color: var(--section-color);
+}
+
+/* footer */
+
+/* From Uiverse.io by akshat-patel28 */
+.loader {
+  position: relative;
+  overflow: hidden;
+  border-right: 3px solid;
+  width: 0px;
+  animation: typewriter 2s steps(10) infinite alternate,
+    blink 0.5s steps(10) infinite;
+    display: inline-block;
+}
+
+.loader-text {
+  font-size: 30px;
+  font-weight: 700;
+  background: var(--yellow-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes typewriter {
+  0% {
+    width: 0px;
+  }
+
+  100% {
+    width: 240px;
+  }
+}
+
+.load {
+    display: flex;
+    align-items: center;
+}
+
+@keyframes blink {
+  0% {
+    border-right-color: rgba(255, 255, 255, 0.75);
+  }
+
+  100% {
+    border-right-color: transparent;
+  }
+}
+
+
+/* contact */
+
+.contact .card:hover img{
+    transform: scale(1);
+}
+
+/* contact */
